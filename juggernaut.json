@@ -1,0 +1,314 @@
+[
+  {
+    "id": "juggernaut_suit",
+    "repairs_like": "survivor_suit",
+    "type": "ARMOR",
+    "category": "armor",
+    "name": { "str": "juggernaut suit" },
+    "description": "A thick heavy armor.",
+    "weight": "14000 g",
+    "volume": "15 L",
+    "price": 200000,
+    "price_postapoc": 12000,
+    "warmth": 65,
+    "material": [ "kevlar", "superalloy", "nomex" ],
+    "symbol": "[",
+    "color": "light_gray",
+    "environmental_protection": 4,
+    "material_thickness": 14,
+    "covers": [ "torso", "arms", "legs", "hands", "feet" ],
+    "coverage": 100,
+    "encumbrance": 40,
+    "techniques": [ "WBLOCK_1" ],
+    "flags": [ "RAINPROOF", "WATERPROOF", "ELECTRIC_IMMUNE", "UNBREAKABLE", "OUTER" ]
+  },
+  {
+    "id": "juggernaut_helmet",
+    "type": "ARMOR",
+    "category": "armor",
+    "name": { "str": "juggernaut helmet" },
+    "description": "An armored helmet.",
+    "weight": "4800 g",
+    "volume": "4 L",
+    "price": 150000,
+    "price_postapoc": 10000,
+    "covers": [ "head", "eyes", "mouth" ],
+    "coverage": 100,
+    "encumbrance": 20,
+    "warmth": 65,
+    "material": [ "kevlar", "superalloy", "nomex" ],
+    "symbol": "[",
+    "color": "light_gray",
+    "environmental_protection": 4,
+    "material_thickness": 14,
+    "techniques": [ "WBLOCK_1" ],
+    "flags": [ "RAINPROOF", "WATERPROOF", "ELECTRIC_IMMUNE", "UNBREAKABLE", "SUN_GLASSES", "GAS_PROOF", "OUTER" ]
+  },
+  {
+    "id": "Jug_Pack",
+    "type": "GENERIC",
+    "symbol": ")",
+    "color": "brown",
+    "name": { "str_sp": "Juggernaut Starter Pack" },
+    "category": "other",
+    "description": "A pack containing a set of modified EOD gears.",
+    "price": "4635 USD",
+    "weight": "20 kg",
+    "volume": "20 L",
+    "to_hit": -2,
+    "material": [ "wood", "steel" ]
+  },
+  {
+    "result": "Jug_Pack",
+    "type": "uncraft",
+    "time": "30 s",
+    "components": [
+      [ [ "juggernaut_helmet", 1 ] ],
+      [ [ "juggernaut_suit", 1 ] ]
+    ],
+    "flags": [ "BLIND_EASY" ]
+  },
+  {
+    "type": "GENERIC",
+    "category": "weapons",
+    "weapon_category": [ "2H_HAMMERS" ],
+    "id": "breaker_hammer_sledge",
+    "name": { "str": "breaker sledge hammer" },
+    "description": "A custom made unbreakable sledge hammer. Slightly lighter than average sledge hammer.",
+    "weight": "3800 g",
+    "color": "light_gray",
+    "symbol": "/",
+    "material": [ "superalloy", "steel" ],
+    "flags": [ "UNBREAKABLE_MELEE", "NONCONDUCTIVE", "ALWAYS_TWOHAND" ],
+    "techniques": [ "WBLOCK_1", "BRUTAL", "WIDE" ],
+    "volume": "1200 ml",
+    "bashing": 45,
+    "to_hit": 2,
+    "price": 12000,
+    "price_postapoc": 500,
+    "qualities": [ [ "HAMMER", 2 ] ]
+  },
+  {
+    "type": "SPELL",
+    "id": "gunlance_spell_hit",
+    "name": { "str": "Gunlance Shot" },
+    "description": "(Magically) fire bullet.",
+    "valid_targets": [ "hostile" ],
+    "message": "",
+    "effect": "target_attack",
+    "damage_type": "true",
+    "min_range": 3,
+    "max_range": 3,
+    "min_damage": 40,
+    "max_damage": 50,
+    "flags": [ "RANDOM_DAMAGE", "SILENT" ],
+    "extra_effects": [ { "id": "gunlance_spell_noise", "hit_self": true }, { "id": "gunlance_spell_rec", "hit_self": true } ]
+  },
+  {
+    "id": "gunlance_spell_noise",
+    "type": "SPELL",
+    "name": { "str": "Gunlance Mechanism" },
+    "description": "Gunlance noise.",
+    "sprite": "fd_null",
+    "message": "",
+    "valid_targets": [ "self" ],
+    "effect": "noise",
+    "min_damage": 100,
+    "max_damage": 100,
+    "flags": [ "NO_EXPLOSION_VFX" ]
+  },
+  {
+    "id": "gunlance_spell_rec",
+    "type": "SPELL",
+    "name": { "str": "Stamina Recovery" },
+    "description": "recover stamina.",
+    "sprite": "fd_null",
+    "message": "",
+    "valid_targets": [ "self" ],
+    "effect": "recover_energy",
+    "effect_str": "STAMINA",
+    "min_damage": 100,
+    "max_damage": 100,
+    "flags": [ "SILENT", "NO_EXPLOSION_VFX" ]
+  },
+  {
+    "type": "GENERIC",
+    "category": "weapons",
+    "weapon_category": [ "GLAIVES", "2H_SWORDS" ],
+    "id": "gunlance",
+    "name": { "str": "Gunlance" },
+    "description": "An industrial looking lance with gun mounted on it. The gun part doesn't seems to work manually.",
+    "weight": "6900 g",
+    "color": "light_gray",
+    "symbol": "/",
+    "material": [ "superalloy", "steel" ],
+    "relic_data": {
+      "passive_effects": [
+        {
+          "has": "WIELD",
+          "condition": "ALWAYS",
+          "hit_you_effect": [
+            {
+              "id": "gunlance_spell_hit",
+              "message": "*BLAM*",
+              "npc_message": "*BLAM*"
+            }
+          ]
+        }
+      ]
+    },
+    "flags": [ "UNBREAKABLE_MELEE", "NONCONDUCTIVE", "SHEATH_SPEAR", "POLEARM", "REACH_ATTACK", "REACH3" ],
+    "techniques": [ "WBLOCK_2", "SPIN", "WIDE" ],
+    "volume": "2000 ml",
+    "bashing": 30,
+    "cutting": 30,
+    "to_hit": 0,
+    "price": 12000,
+    "price_postapoc": 500
+  },
+  {
+    "id": "player_inventory",
+    "repairs_like": "backpack",
+    "type": "ARMOR",
+    "name": { "str": "inventory" },
+    "description": "Carry by weight.",
+    "weight": "0 g",
+    "volume": "0 ml",
+    "price": "35 USD",
+    "material": [ "cotton" ],
+    "material_thickness": 0,
+    "symbol": "s",
+    "color": "dark_gray",
+    "coverage": 100,
+    "encumbrance": 0,
+    "storage": "1000 L",
+    "flags": [ "WATER_FRIENDLY", "AURA", "UNBREAKABLE", "HEAVY_WEAPON_SUPPORT", "VARSIZE" ]
+  },
+  {
+    "type": "mutation",
+    "id": "PROTAGONIST",
+    "name": { "str": "?????" },
+    "points": -99,
+    "valid": false,
+    "purifiable": false,
+    "description": "This power shouldn't exist on mortal hand.",
+    "falling_damage_multiplier": 0,
+    "encumbrance_always": [
+      [ "head", -50 ],
+      [ "eyes", -50 ],
+      [ "mouth", -50 ],
+      [ "torso", -50 ],
+      [ "arm_l", -50 ],
+      [ "arm_r", -50 ],
+      [ "hand_l", -50 ],
+      [ "hand_r", -50 ],
+      [ "leg_l", -50 ],
+      [ "leg_r", -50 ],
+      [ "foot_l", -50 ],
+      [ "foot_r", -50 ]
+    ]
+  },
+  {
+    "id": "player",
+    "repairs_like": "backpack",
+    "type": "ARMOR",
+    "name": { "str": "?????" },
+    "description": "?????",
+    "weight": "0 g",
+    "volume": "0 ml",
+    "price": "1 USD",
+    "material": [ "superalloy" ],
+    "material_thickness": 0,
+    "symbol": "s",
+    "color": "red",
+    "coverage": 0,
+    "encumbrance": 0,
+    "storage": "1000 L",
+    "relic_data": {
+      "passive_effects": [
+        {
+          "has": "WORN",
+          "condition": "ALWAYS",
+          "mutations": [ "PROTAGONIST" ]
+        }
+      ]
+    },
+    "flags": [ "WATER_FRIENDLY", "AURA", "UNBREAKABLE", "HEAVY_WEAPON_SUPPORT", "VARSIZE" ]
+  },
+  {
+    "result": "player_inventory",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "speech",
+    "difficulty": 0,
+    "time": "1 s",
+    "autolearn": true,
+    "components": [ [ [ "rag", 1 ] ] ]
+  },
+  {
+    "result": "player",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "speech",
+    "difficulty": 0,
+    "time": "1 s",
+    "autolearn": true,
+    "components": [ [ [ "player_inventory", 1 ] ] ]
+  },
+  {
+    "type": "mutation",
+    "id": "jug_set",
+    "name": { "str": "Juggernaut Set" },
+    "points": 0,
+    "description": "Free set of modified EOD gear.",
+    "starting_trait": true,
+    "purifiable": false,
+    "valid": true,
+    "player_display": false,
+    "visibility": 0,
+    "ugliness": 0
+  },
+  {
+    "type": "profession_item_substitutions",
+    "item": "Jug_Pack",
+    "bonus": { "present": [ "jug_set" ] }
+  },
+  {
+    "type": "mutation",
+    "id": "breaker_set",
+    "name": { "str": "Breaker Sledge Hammer" },
+    "points": 0,
+    "description": "Free unbreakable custom sledge hammer.",
+    "starting_trait": true,
+    "purifiable": false,
+    "valid": true,
+    "player_display": false,
+    "visibility": 0,
+    "ugliness": 0
+  },
+  {
+    "type": "profession_item_substitutions",
+    "item": "breaker_hammer_sledge",
+    "bonus": { "present": [ "breaker_set" ] }
+  },
+  {
+    "type": "mutation",
+    "id": "gunlance_set",
+    "name": { "str": "Gunlance" },
+    "points": 0,
+    "description": "Free big, heavy thing called Gunlance.",
+    "starting_trait": true,
+    "purifiable": false,
+    "valid": true,
+    "player_display": false,
+    "visibility": 0,
+    "ugliness": 0
+  },
+  {
+    "type": "profession_item_substitutions",
+    "item": "gunlance",
+    "bonus": { "present": [ "gunlance_set" ] }
+  }
+]

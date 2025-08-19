@@ -1,0 +1,64 @@
+[
+  {
+    "type": "mod_tileset",
+    "compatibility": [
+      "Chibi_Ultica",
+      "MshockXottoplus",
+      "UNDEAD_PEOPLE",
+      "UNDEAD_PEOPLE_BASE",
+      "UNDEAD_PEOPLE_LEGACY",
+      "UlticaShell",
+      "MshockXottoplus12",
+      "MSX++DEAD_PEOPLE",
+      "MXplus12_for_cosmetics",
+      "MSXotto+"
+    ],
+    "tiles-new": [
+      {
+        "file": "juggernaut.png",
+        "tiles": [
+          { "id": "juggernaut_suit", "fg": 0, "rotates": false },
+          { "id": "overlay_worn_juggernaut_suit", "fg": 1, "rotates": false },
+          { "id": "juggernaut_helmet", "fg": 2, "rotates": false },
+          { "id": "overlay_worn_juggernaut_helmet", "fg": 3, "rotates": false },
+          { "id": "breaker_hammer_sledge", "fg": 4, "rotates": false },
+          { "id": "overlay_wielded_breaker_hammer_sledge", "fg": 5, "rotates": false }
+        ],
+        "//": "range 0 to 5",
+        "sprite_width": 32,
+        "sprite_height": 32,
+        "sprite_offset_x": 0,
+        "sprite_offset_y": 0
+      }
+    ]
+  },
+  {
+    "type": "mod_tileset",
+    "compatibility": [
+      "Chibi_Ultica",
+      "MshockXottoplus",
+      "UNDEAD_PEOPLE",
+      "UNDEAD_PEOPLE_BASE",
+      "UNDEAD_PEOPLE_LEGACY",
+      "UlticaShell",
+      "MshockXottoplus12",
+      "MSX++DEAD_PEOPLE",
+      "MXplus12_for_cosmetics",
+      "MSXotto+"
+    ],
+    "tiles-new": [
+      {
+        "file": "gunlance.png",
+        "tiles": [
+          { "id": "gunlance", "fg": 0, "rotates": false },
+          { "id": "overlay_wielded_gunlance", "fg": 0, "rotates": false }
+        ],
+        "//": "range 0 to 0",
+        "sprite_width": 32,
+        "sprite_height": 42,
+        "sprite_offset_x": 0,
+        "sprite_offset_y": -10
+      }
+    ]
+  }
+]

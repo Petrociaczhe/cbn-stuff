@@ -1,0 +1,94 @@
+[
+  {
+    "type": "martial_art",
+    "id": "MA_GUN",
+    "name": { "str": "Epic Action Movie Gun-fu" },
+    "description": "literally just krav maga with different buff.",
+    "initiate": [ "You are him.", "%s is him." ],
+    "autolearn": [ [ "melee", "3" ] ],
+    "arm_block": 2,
+    "leg_block": 4,
+    "static_buffs": [
+      {
+        "id": "BUFF_GUN_STATIC",
+        "name": "The Basic of CQC",
+        "description": "You know the basic right?",
+        "melee_allowed": true,
+        "unarmed_allowed": true,
+        "bonus_blocks": 2,
+        "bonus_dodges": 2,
+        "flat_bonuses": [ { "stat": "block", "scaling-stat": "dex", "scale": 0.2 }, { "stat": "dodge", "scaling-stat": "dex", "scale": 0.2 } ]
+      }
+    ],
+    "onpause_buffs": [
+      {
+        "id": "BUFF_GUN_PAUSE",
+        "name": "Stand Off",
+        "description": "Any seconds now...",
+        "melee_allowed": true,
+        "unarmed_allowed": true,
+        "buff_duration": 1,
+        "max_stacks": 3,
+        "flat_bonuses": [ { "stat": "hit", "scale": 1 }, { "stat": "speed", "scale": 10 } ]
+      }
+    ],
+    "onmove_buffs": [
+      {
+        "id": "BUFF_GUN_MOVE",
+        "name": "Chase On",
+        "description": "What are you waiting? GO!",
+        "melee_allowed": true,
+        "unarmed_allowed": true,
+        "buff_duration": 1,
+        "max_stacks": 2,
+        "flat_bonuses": [ { "stat": "speed", "scale": 10 } ]
+      }
+    ],
+    "onblock_buffs": [
+      {
+        "id": "BUFF_GUN_BLOCK",
+        "name": "Momentum: Block",
+        "description": "Directed the danger away",
+        "melee_allowed": true,
+        "unarmed_allowed": true,
+        "buff_duration": 3,
+        "max_stacks": 5,
+        "flat_bonuses": [ { "stat": "block", "scaling-stat": "dex", "scale": 0.15 } ],
+        "mult_bonuses": [ { "stat": "speed", "scale": 1.05 } ]
+      }
+    ],
+    "ondodge_buffs": [
+      {
+        "id": "BUFF_GUN_DODGE",
+        "name": "Momentum: Dodge",
+        "description": "Too close to the danger.",
+        "melee_allowed": true,
+        "unarmed_allowed": true,
+        "buff_duration": 3,
+        "max_stacks": 5,
+        "flat_bonuses": [ { "stat": "dodge", "scaling-stat": "dex", "scale": 0.15 } ],
+        "mult_bonuses": [ { "stat": "speed", "scale": 1.05 } ]
+      }
+    ],
+    "techniques": [
+      "tec_krav_maga_rapid",
+      "tec_krav_maga_crit",
+      "tec_krav_maga_takedown",
+      "tec_krav_maga_disarm",
+      "tec_krav_maga_break",
+      "tec_krav_maga_counter"
+    ],
+    "weapon_category": [
+      "PISTOLS",
+      "REVOLVERS",
+      "RIFLES",
+      "SHOTGUNS",
+      "SUBMACHINE_GUNS",
+      "MACHINE_GUNS",
+      "GRENADE_LAUNCHERS",
+      "KNIVES",
+      "BATONS",
+      "TONFAS"
+    ]
+  }
+]

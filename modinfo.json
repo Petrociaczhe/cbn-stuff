@@ -1,0 +1,12 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "crosspass_stuff",
+    "name": "random stuff",
+    "authors": [ "Crosspass" ],
+    "maintainers": [ "Petrociaczhe" ],
+    "description": "Small collection of half assed stuff. Contain gears that only available character creation for free, 1 inventory capacity cheat item with only a rag (+1 more cheaty item made of said item), and 2 auto learn martial arts.",
+    "category": "items",
+    "dependencies": [ "bn" ]
+  }
+]
